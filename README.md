@@ -234,5 +234,7 @@ ZCOMV_ZCGT
 ZCOM_VKBUR
 <img width="850" height="424" alt="image" src="https://github.com/user-attachments/assets/8594cf20-5a6f-4655-91f3-14cb64eb2129" />
 
+ZEXIT_CHECK
+<img width="714" height="401" alt="image" src="https://github.com/user-attachments/assets/9c9c481d-508a-4267-91da-a6b6667bfd34" />
 
 
